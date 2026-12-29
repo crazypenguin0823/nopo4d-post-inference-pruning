@@ -1,0 +1,11 @@
+name,n_total_seeds,n_timed_seeds,n_untimed_na,prune_median_ms_timed_mean,breakeven_frames_timed_mean
+random_cpu,10,2,8,42.033,9.35
+random_gpu,10,2,8,6.7059,1.4
+v3a_tile16,10,2,8,9.3509,2.1
+v3a_tile8,10,2,8,11.1974,3.75
+v3b_ml_a0.5,10,2,8,8.505,1.85
+v3b_motion_a0.5,10,2,8,7.9995,1.9
+v3c_t16_ml_a0.5,10,2,8,10.5067,2.1
+v3c_t16_mot_a0.5,10,2,8,9.9833,2.1
+v3d_t16_b0.5,10,2,8,10.0119,2.2
+v3d_t16_b1.0,10,2,8,9.7143,2.0

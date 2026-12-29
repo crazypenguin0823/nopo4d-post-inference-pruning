@@ -1,0 +1,4 @@
+scene,n_gaussians,pure_render_unpruned_4views_ms,pure_render_unpruned_fps,prune_render_vox_b025_4views_ms,full_e2e_unpruned_enc_ren_ms,full_e2e_vox_b025_enc_prune_ren_ms
+coffee_martini,2912073,25.25,158.43,27.45,1051.8,1039.02
+cut_roasted_beef,3000546,26.31,152.05,32.12,1162.73,1019.14
+flame_steak,2980408,26.1,153.23,28.92,1030.4,1022.46

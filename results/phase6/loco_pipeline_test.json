@@ -1,0 +1,19 @@
+{
+  "input_cameras": [
+    0,
+    1,
+    2
+  ],
+  "held_out_camera": 3,
+  "leakage_check_passed": true,
+  "input_shape": [
+    1,
+    12,
+    3,
+    448,
+    448
+  ],
+  "encoder_3cam_ok": true,
+  "num_gaussians_3cam": 2299779,
+  "note": "Pipeline test only on dev example assets/examples. Held-out cam3 RGB NOT fed to encoder or pose fitting; true held-out novel-view GT evaluation requires external multi-view dataset with known/aligned rig extrinsics."
+}

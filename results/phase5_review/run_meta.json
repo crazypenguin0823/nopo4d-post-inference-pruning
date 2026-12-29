@@ -1,0 +1,34 @@
+{
+  "prune_warmup": 5,
+  "prune_runs": 20,
+  "render_warmup": 10,
+  "render_runs": 30,
+  "chunk_size": 10,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "prune_ratio": 0.3,
+  "motion_mask_coverage": 0.020406294614076614,
+  "n_total": 3211264,
+  "n_valid": 3211264,
+  "targets_unrounded": {
+    "fid_psnr": 37.0,
+    "fid_psnr_dyn": 31.5,
+    "rec_psnr": 27.65,
+    "rec_psnr_dyn": 21.86,
+    "render_fps_median": 205.0,
+    "vram_reduction_pct": 27.0
+  },
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "torch_version": "2.11.0+cu128",
+  "cuda_version": "12.8"
+}

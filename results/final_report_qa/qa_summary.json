@@ -1,0 +1,44 @@
+{
+  "deliverables": {
+    "zh_tw_docx": "E:\\VP\\final_report\\Video_Process_Final_Project_ZH-TW.docx",
+    "en_docx": "E:\\VP\\final_report\\Video_Process_Final_Project_EN.docx"
+  },
+  "final_report_dir_only_two_docx": true,
+  "pages": {
+    "zh_tw": 12,
+    "en": 12
+  },
+  "authors_verified_both_versions": [
+    "615415026 陳澤平",
+    "615415159 王仁楷",
+    "614410166 范光輝"
+  ],
+  "cover_title_verbatim": "Video Process Final Project",
+  "counts_per_version": {
+    "figures": 5,
+    "numbered_tables": 6,
+    "equations": 2,
+    "ieee_references": 10
+  },
+  "phase6c_raw_audit": {
+    "quality_rows": 630,
+    "timing_raw_rows": 600,
+    "gt_psnr_unpruned": 16.047,
+    "gt_psnr_candidate": 15.285,
+    "gt_psnr_delta": -0.762,
+    "pure_render_fps_unpruned": 137.34,
+    "pure_render_fps_candidate": 195.80,
+    "per_clip_speedup_mean_pct": 43.16,
+    "vram_allocated_saving_pct": 19.40,
+    "prune_plus_render_4v_ms": 31.10,
+    "unpruned_render_4v_ms": 29.25,
+    "faster_clips_4v": "1/15",
+    "breakeven_frames": 5.89
+  },
+  "verification_tools": [
+    "python-docx 1.2.0",
+    "Microsoft Word COM automation (native TOC + PAGE field update + PDF export)",
+    "PyMuPDF (pymupdf 2.3) page rendering to PNG + visual inspection"
+  ],
+  "uncompleted_items": []
+}

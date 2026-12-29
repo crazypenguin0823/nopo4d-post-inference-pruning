@@ -1,0 +1,9 @@
+{
+  "voxel_size": 0.02,
+  "time_bins": 4,
+  "n_voxels": 80753,
+  "group_size_min": 1,
+  "group_size_p50": 16.0,
+  "group_size_p95": 159.0,
+  "group_size_max": 652
+}

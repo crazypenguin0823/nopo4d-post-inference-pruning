@@ -1,0 +1,14 @@
+{
+  "verified_before_loading_cam00_rgb": true,
+  "scene": "coffee_martini",
+  "clip_idx": 0,
+  "input_cam_names": [
+    "cam01",
+    "cam07",
+    "cam13",
+    "cam20"
+  ],
+  "held_out_cam_name": "cam00",
+  "voxel_index_sha256_before_gt": "1f48eb85fcbe8a7b",
+  "note": "cam00 RGB was NOT read into memory until AFTER encoder, Sim(3), and pruning indices were computed."
+}

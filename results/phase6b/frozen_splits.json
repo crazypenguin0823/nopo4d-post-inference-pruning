@@ -1,0 +1,310 @@
+{
+  "dataset": "N3DV v1.0 (CC BY-NC 4.0)",
+  "source": "https://github.com/facebookresearch/Neural_3D_Video/releases/tag/v1.0",
+  "excluded_scene": "cook_spinach (suspected overlap with upstream assets/examples)",
+  "scenes": {
+    "coffee_martini": {
+      "scene": "coffee_martini",
+      "num_mp4s": 18,
+      "poses_bounds_shape": [
+        18,
+        17
+      ],
+      "missing_camera_ids": [
+        3,
+        15,
+        17
+      ],
+      "min_frames": 300,
+      "max_frames": 300,
+      "unique_resolutions": [
+        [
+          2028,
+          2704
+        ]
+      ],
+      "unique_fps": [
+        30.0
+      ],
+      "pb_hwf_row0": [
+        2028.0,
+        2704.0,
+        1460.754
+      ],
+      "test_camera": {
+        "pb_row": 0,
+        "cam_name": "cam00"
+      },
+      "input_cameras": [
+        {
+          "pb_row": 1,
+          "cam_name": "cam01",
+          "sorted_pos": 0
+        },
+        {
+          "pb_row": 6,
+          "cam_name": "cam07",
+          "sorted_pos": 5
+        },
+        {
+          "pb_row": 12,
+          "cam_name": "cam13",
+          "sorted_pos": 11
+        },
+        {
+          "pb_row": 17,
+          "cam_name": "cam20",
+          "sorted_pos": 16
+        }
+      ],
+      "clips": [
+        {
+          "pct": 0.1,
+          "frame_indices": [
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "pct": 0.3,
+          "frame_indices": [
+            88,
+            89,
+            90,
+            91
+          ]
+        },
+        {
+          "pct": 0.5,
+          "frame_indices": [
+            148,
+            149,
+            150,
+            151
+          ]
+        },
+        {
+          "pct": 0.7,
+          "frame_indices": [
+            207,
+            208,
+            209,
+            210
+          ]
+        },
+        {
+          "pct": 0.9,
+          "frame_indices": [
+            267,
+            268,
+            269,
+            270
+          ]
+        }
+      ],
+      "mae_vs_dev_example_cam0_t0": 0.2604
+    },
+    "cut_roasted_beef": {
+      "scene": "cut_roasted_beef",
+      "num_mp4s": 20,
+      "poses_bounds_shape": [
+        20,
+        17
+      ],
+      "missing_camera_ids": [
+        4
+      ],
+      "min_frames": 300,
+      "max_frames": 300,
+      "unique_resolutions": [
+        [
+          2028,
+          2704
+        ]
+      ],
+      "unique_fps": [
+        30.0
+      ],
+      "pb_hwf_row0": [
+        2028.0,
+        2704.0,
+        1462.738
+      ],
+      "test_camera": {
+        "pb_row": 0,
+        "cam_name": "cam00"
+      },
+      "input_cameras": [
+        {
+          "pb_row": 1,
+          "cam_name": "cam01",
+          "sorted_pos": 0
+        },
+        {
+          "pb_row": 7,
+          "cam_name": "cam08",
+          "sorted_pos": 6
+        },
+        {
+          "pb_row": 13,
+          "cam_name": "cam14",
+          "sorted_pos": 12
+        },
+        {
+          "pb_row": 19,
+          "cam_name": "cam20",
+          "sorted_pos": 18
+        }
+      ],
+      "clips": [
+        {
+          "pct": 0.1,
+          "frame_indices": [
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "pct": 0.3,
+          "frame_indices": [
+            88,
+            89,
+            90,
+            91
+          ]
+        },
+        {
+          "pct": 0.5,
+          "frame_indices": [
+            148,
+            149,
+            150,
+            151
+          ]
+        },
+        {
+          "pct": 0.7,
+          "frame_indices": [
+            207,
+            208,
+            209,
+            210
+          ]
+        },
+        {
+          "pct": 0.9,
+          "frame_indices": [
+            267,
+            268,
+            269,
+            270
+          ]
+        }
+      ],
+      "mae_vs_dev_example_cam0_t0": 0.043
+    },
+    "flame_steak": {
+      "scene": "flame_steak",
+      "num_mp4s": 21,
+      "poses_bounds_shape": [
+        21,
+        17
+      ],
+      "missing_camera_ids": [],
+      "min_frames": 300,
+      "max_frames": 300,
+      "unique_resolutions": [
+        [
+          2028,
+          2704
+        ]
+      ],
+      "unique_fps": [
+        30.0
+      ],
+      "pb_hwf_row0": [
+        2028.0,
+        2704.0,
+        1462.067
+      ],
+      "test_camera": {
+        "pb_row": 0,
+        "cam_name": "cam00"
+      },
+      "input_cameras": [
+        {
+          "pb_row": 1,
+          "cam_name": "cam01",
+          "sorted_pos": 0
+        },
+        {
+          "pb_row": 7,
+          "cam_name": "cam07",
+          "sorted_pos": 6
+        },
+        {
+          "pb_row": 14,
+          "cam_name": "cam14",
+          "sorted_pos": 13
+        },
+        {
+          "pb_row": 20,
+          "cam_name": "cam20",
+          "sorted_pos": 19
+        }
+      ],
+      "clips": [
+        {
+          "pct": 0.1,
+          "frame_indices": [
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "pct": 0.3,
+          "frame_indices": [
+            88,
+            89,
+            90,
+            91
+          ]
+        },
+        {
+          "pct": 0.5,
+          "frame_indices": [
+            148,
+            149,
+            150,
+            151
+          ]
+        },
+        {
+          "pct": 0.7,
+          "frame_indices": [
+            207,
+            208,
+            209,
+            210
+          ]
+        },
+        {
+          "pct": 0.9,
+          "frame_indices": [
+            267,
+            268,
+            269,
+            270
+          ]
+        }
+      ],
+      "mae_vs_dev_example_cam0_t0": 0.0727
+    }
+  }
+}

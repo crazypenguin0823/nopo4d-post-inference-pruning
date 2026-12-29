@@ -1,0 +1,13 @@
+{
+  "n_total": 3211264,
+  "n_valid": 3211264,
+  "direct_count_ge_001": 3200252,
+  "selector_n_kept": 3200252,
+  "retention_ratio": 0.9965708207110969,
+  "exact_match": true,
+  "fid_psnr": 54.31671142578125,
+  "fid_psnr_dyn": 61.7459831237793,
+  "rec_psnr": 27.499900817871094,
+  "render_fps_median": 166.00836100631454,
+  "peak_alloc_mb": 7183.7353515625
+}

@@ -1,0 +1,32 @@
+# Large data, caches, and third-party upstream clones
+/data/
+/cache/
+/upstream/
+*.zip
+*.mp4
+*.pt
+*.pth
+*.safetensors
+*.npy
+
+# Python / testing artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+
+# Logs and temporary QA renders
+*.log
+/results/final_report_qa/pages/
+/results/final_report_qa/pdf/
+/results/final_report_qa/rev/
+/results/stage1_official_baseline/images/
+
+# Internal working prompt specs
+/GEMINI_*.md
+
+# OS / Office temp files
+~$*.docx
+.DS_Store
+Thumbs.db

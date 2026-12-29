@@ -1,0 +1,23 @@
+{
+  "voxelizer_active": true,
+  "n_total": 2969174,
+  "n_valid": 2969174,
+  "n_padding": 0,
+  "coord_min": [
+    -1.4836,
+    -0.7749,
+    0.3105
+  ],
+  "coord_max": [
+    0.8555,
+    0.8024,
+    2.1023
+  ],
+  "voxel_size": 0.02,
+  "time_bins": 4,
+  "n_voxels_002": 80732,
+  "group_size_p50": 16.0,
+  "group_size_p95": 141.0,
+  "group_size_max": 383,
+  "encode_ms_from_stage_baseline": 1926.6000000000001
+}

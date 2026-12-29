@@ -1,0 +1,10 @@
+{
+  "scene": "coffee_martini",
+  "clip_idx": 0,
+  "gaussians_max_abs_diff": 1.7881393432617188e-07,
+  "sim3_c2w_max_abs_diff": 0.0,
+  "prune_indices_exact_equal": true,
+  "rendered_cam00_max_abs_diff": 5.823373794555664e-05,
+  "score_on_real_gt_psnr": 14.3239,
+  "score_on_zero_gt_psnr": 4.849
+}
