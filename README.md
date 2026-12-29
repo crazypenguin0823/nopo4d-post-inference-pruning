@@ -1,10 +1,13 @@
 # NoPo4D Post-Inference Gaussian Pruning
 
+<p align="center">
+  <b>English</b> | <a href="README.zh-TW.md">繁體中文</a>
+</p>
+
 **Rendering Efficiency and Novel-View Quality Trade-Offs of Post-Inference Gaussian Pruning on NoPo4D**  
 *(Video Process Final Project — Reproducible Research Repository)*
 
-> **Authors**: `615415026 陳澤平` · `615415159 王仁楷` · `614410166 范光輝`  
-> **繁體中文摘要**：本研究針對預訓練動態 4D 高斯潑濺模型 **NoPo4D**（凍結權重、不重訓、不改上游原始碼），實作並驗證一套推論後 **3D 時空 Voxel 配額隨機剪枝與基礎透明度補償方法（`voxel_random_0.02_b0.25`）**。於 N3DV v1.0 三個場景、嚴格保留視角 `cam00` 與正確 448px 標定內參 `test_K_cal` 下，剪掉 30% Gaussians 可將純渲染速度提升 **+43.16%**（`137.34 → 195.80 FPS`）、隔離峰值 VRAM 下降 **19.40%**，並完全消除全域 `effective_opacity` 剪枝造成的白洞崩潰（較其高 **+3.072 dB**）。保留視角 GT PSNR 則由 `16.047` 降至 `15.285 dB`（`−0.762 dB`），尚未達 `≤ 0.3 dB` 原訂驗收門檻；平均約 **5.89 幀**回收單次剪枝成本（`11.73 ms`）。
+> **Authors**: `615415026 陳澤平` · `615415159 王仁楷` · `614410166 范光輝`
 
 ---
 
