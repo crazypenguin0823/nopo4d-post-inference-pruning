@@ -83,7 +83,7 @@ Evaluated on 3 N3DV v1.0 scenes (`coffee_martini`, `cut_roasted_beef`, `flame_st
 ├── final_report/                # Final editable Word papers (ZH-TW & EN, 12 pages each)
 ├── PHASE6C_REPORT.md            # Detailed Phase 6C technical report
 ├── STATUS.md                    # Complete project progression log
-└── LICENSE                      # MIT License (+ third-party notices)
+└── LICENSE                      # All Rights Reserved (+ third-party notices)
 ```
 
 ---
@@ -168,4 +168,4 @@ Located in [`final_report/`](final_report/):
 - **gsplat**: Ye et al., *"gsplat: An Open-Source Library for Gaussian Splatting"* ([arXiv:2409.06765](https://arxiv.org/abs/2409.06765)).
 
 ## License
-Original code in this repository is released under the [MIT License](LICENSE). Third-party datasets and upstream repositories remain under their respective licenses.
+All original code, results, and reports in this repository are currently **All Rights Reserved**. No copying, modification, redistribution, or reuse is permitted without prior written permission from the copyright holders; see [LICENSE](LICENSE). Third-party datasets and upstream repositories remain under their respective licenses.

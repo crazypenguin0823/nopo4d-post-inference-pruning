@@ -85,7 +85,7 @@
 ├── final_report/                # 最終可編輯 Word 論文（繁中與英文，各 12 頁）
 ├── PHASE6C_REPORT.md            # Phase 6C 詳細技術報告
 ├── STATUS.md                    # 專案完整進度紀錄
-└── LICENSE                      # MIT 授權（含第三方資料集與程式碼聲明）
+└── LICENSE                      # All Rights Reserved（含第三方授權聲明）
 ```
 
 ---
@@ -168,4 +168,4 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/update_and_expor
 - **gsplat**: Ye et al., *"gsplat: An Open-Source Library for Gaussian Splatting"* ([arXiv:2409.06765](https://arxiv.org/abs/2409.06765))
 
 ## 授權
-本專案原創程式碼採 [MIT License](LICENSE) 釋出；第三方資料集與上游套件沿用各自原有授權。
+本專案原創程式碼、實驗結果與報告目前為 **All Rights Reserved（保留所有權利）**，未經著作權人書面同意不得複製、修改、散佈或再利用；詳見 [LICENSE](LICENSE)。第三方資料集與上游套件沿用各自原有授權。
